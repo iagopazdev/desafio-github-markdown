@@ -26,7 +26,7 @@ Desafio do Curso de Git Github da DIO, usando markdown.
 |Linux Fundamentals | [Certificado](https://hermes.dio.me/certificates/GTMSSSMI.pdf)
 |IA Generativas | [Certificado](https://hermes.dio.me/certificates/SXGWPXSI.pdf)
 |Python | [Certificado](https://lms.ev.org.br/mpls/Web/Lms/Student/PrintCertificateContent.aspx?uid=13889589&p=xsK26ahcXdUPcMO7juiqOyC9t%252b7Pedvz)
-|GitHub | Em Conclusão
+|GitHub | [Certificado](https://web.dio.me/track/formacao-github-certification)
 -----
 #### Status #### 
 
