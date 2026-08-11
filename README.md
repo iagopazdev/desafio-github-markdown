@@ -1,6 +1,7 @@
 # desafio-github-markdown
-Desafio do Curso de Git Github da DIO, usando markdown.
+Desafio do Curso de Git Github da DIO, recebemos a atividade pratica de criarmos um repositorio pessoal, criar o Readme e usar as marcações markdown.
 #O mesmo é o Readme do Perfil.
+
 
 ## Bem-vindos 👋
 ![Gif nerd no desktop](https://i.pinimg.com/originals/90/70/32/9070324cdfc07c68d60eed0c39e77573.gif)
